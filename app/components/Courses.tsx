@@ -109,23 +109,42 @@ const Courses = () => {
   }
 ];
   return (
-    <div className="bg-olive-100 py-16 px-4">
-        <div className="max-w-7xl mx-auto">
+     <section className="bg-olive-100 py-12 sm:py-16 px-4 sm:px-6 md:px-10 lg:px-16">
+
+      <div className="max-w-7xl mx-auto">
+
+        {/* Heading */}
         <div className="text-center mb-9">
-      <h1 className="text-4xl md:text-[40px] font-medium text-zinc-900 mt-6">Explore Our Training Programs</h1>
-      <p className="text-base text-zinc-600 max-w-sm mx-auto mt-3">Choose the right course to build industry-ready skills and take the next step toward your career</p>
+          <h1 className="text-2xl sm:text-3xl md:text-[40px] font-medium text-zinc-900 mt-6">
+            Explore Our Training Programs
+          </h1>
+
+          <p className="text-sm sm:text-base text-zinc-600 max-w-sm mx-auto mt-3">
+            Choose the right course to build industry-ready skills and take the next step toward your career
+          </p>
+        </div>
+
+        {/* Horizontal Slider */}
+        <div className="flex gap-5 sm:gap-8 overflow-x-auto overflow-y-hidden w-full px-2 pb-5 snap-x snap-mandatory scrollbar-none">
+
+          {courses.map((item, index) => (
+            <div
+              key={index}
+              className="shrink-0 w-[85%] min-[480px]:w-[60%] sm:w-[48%] md:w-[40%] lg:w-[31%] snap-start"
+            >
+              <Card
+                title={item.title}
+                description={item.description}
+                image={item.image}
+              />
+            </div>
+          ))}
+
+        </div>
+
       </div>
-      <div className="flex gap-10 justify-start items-stretch w-full overflow-x-auto overflow-y-hidden px-2 pb-5 scrollbar-none">
-        {
-            courses.map((item, index)=>(
-                <Card title={item.title} description={item.description} image={item.image} key={index}/>
-            ))
-        }
-        
-      </div>
-     
-    </div>
-    </div>
+
+    </section>
   )
 }
 

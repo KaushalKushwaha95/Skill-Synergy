@@ -1,59 +1,125 @@
-import Image from "next/image"
+
 const TrainingPrograms = () => {
-    return (
-        <>
-         <section className="bg-zinc-100 py-16 px-4">
-                <div className="max-w-6xl mx-auto">
-                    <div className="text-center mb-9">
-                        <span className="text-xs text-zinc-900 bg-white rounded-full px-6 py-2">WHY SKILL SYNERGY?</span>
-                        <h1 className="text-4xl md:text-[40px] font-medium text-zinc-900 mt-6">Highlights of Our IT Training Programs</h1>
-                        <p className="text-base text-zinc-600 max-w-sm mx-auto mt-3">Build industry-relevant skills through practical training, expert guidance and career-focused learning.</p>
-                    </div>
+  return (
+    <section className="bg-zinc-100 py-12 sm:py-16 px-4 sm:px-6 md:px-10 lg:px-16">
 
-                    <div className="flex flex-col gap-5">
-                        {/* Row 1 */}
-                        <div className="flex flex-col md:flex-row gap-5">
-                            <div className="md:w-[60%] md:h-60 bg-white rounded-xl hover:shadow-sm transition-all duration-300 p-5 flex flex-col md:flex-row gap-5">
-                                {/* <Image src="https://assets.prebuiltui.com/components/feature-sections/feature-workspace-img.png" alt="Feature workspace" className="w-full h-48 md:h-full md:w-[45%] object-cover rounded-2xl" /> */}
-                                <div className="flex flex-col mt-2">
-                                    <div className="size-11 bg-zinc-900 rounded-lg flex items-center justify-center mb-5">
-                                          </div>
-                                    <h3 className="text-sm font-medium text-zinc-900">Industry-Relevant Curriculum</h3>
-                                    <p className="text-sm/6 text-zinc-800 mt-2.5">Learn the latest technologies and tools through a structured curriculum designed around current industry requirements.</p>
-                                </div>
-                            </div>
+      <div className="max-w-6xl mx-auto">
 
-                            <div className="md:w-[40%] bg-white rounded-xl hover:shadow-sm transition-all duration-300 px-6 py-6 md:pt-7">
-                                <div className="size-11 bg-zinc-900 rounded-lg flex items-center justify-center mb-5">
-                                </div>
-                                <h3 className="text-sm font-medium text-zinc-900">Hands-on Practical Training</h3>
-                                <p className="text-sm text-zinc-800 mt-2.5">Gain practical experience through live projects, assignments and real-world learning activities.</p>
-                            </div>
-                        </div>
+        {/* Heading */}
+        <div className="text-center mb-8 sm:mb-10">
 
-                        {/* Row 2 */}
-                        <div className="flex flex-col md:flex-row gap-5">
-                            <div className="md:w-[40%] bg-white rounded-xl hover:shadow-sm transition-all duration-300 px-6 py-6 md:pt-7">
-                                <div className="size-11 bg-zinc-900 rounded-lg flex items-center justify-center mb-5">
-                                </div>
-                                <h3 className="text-sm font-medium text-zinc-900">Expert Mentorship</h3>
-                                <p className="text-sm text-zinc-800 mt-2.5">Get personalized guidance and support from experienced trainers throughout your learning journey.</p>
-                            </div>
+          <span className="text-[10px] sm:text-xs text-zinc-900 bg-white rounded-full px-5 sm:px-6 py-2">
+            WHY SKILL SYNERGY?
+          </span>
 
-                            <div className="md:w-[60%] md:h-60 bg-white rounded-xl hover:shadow-sm transition-all duration-300 p-5 flex flex-col md:flex-row gap-5">
-                                {/* <Image src="https://assets.prebuiltui.com/components/feature-sections/feature-minimal-office-img.png" alt="Feature office" className="w-full h-48 md:h-full md:w-[45%] object-cover rounded-2xl" /> */}
-                                <div className="flex flex-col mt-2">
-                                    <div className="size-11 bg-zinc-900 rounded-lg flex items-center justify-center mb-5">
-                                    </div>
-                                    <h3 className="text-sm font-medium text-zinc-900">Placement Assistance</h3>
-                                    <p className="text-sm/6 text-zinc-800 mt-2.5">Prepare for career opportunities with resume building, interview preparation and job referral support.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </>
-    )
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-medium text-zinc-900 mt-6 leading-tight">
+            Highlights of Our IT Training Programs
+          </h1>
+
+          <p className="text-sm sm:text-base text-zinc-600 max-w-md mx-auto mt-3 leading-6">
+            Build industry-relevant skills through practical training, expert guidance and career-focused learning.
+          </p>
+
+        </div>
+
+        <div className="flex flex-col gap-4 sm:gap-5">
+
+          {/* Row 1 */}
+          <div className="flex flex-col md:flex-row gap-4 sm:gap-5">
+
+            {/* Card 1 */}
+            <div className="w-full md:w-[60%] min-h-[220px] md:min-h-[240px] bg-white rounded-xl hover:shadow-md transition-all duration-300 p-5 sm:p-6 flex flex-col justify-center">
+
+              <div className="size-10 sm:size-11 bg-zinc-900 rounded-lg mb-4 sm:mb-5"></div>
+
+              <h3 className="text-sm sm:text-base font-medium text-zinc-900">
+                Industry-Relevant Curriculum
+              </h3>
+
+              <p className="text-sm sm:text-base leading-6 text-zinc-800 mt-2.5">
+                Learn the latest technologies and tools through a structured curriculum designed around current industry requirements.
+              </p>
+
+            </div>
+
+            {/* Card 2 */}
+            <div className="w-full md:w-[40%] min-h-[190px] md:min-h-[240px] bg-white rounded-xl hover:shadow-md transition-all duration-300 px-5 sm:px-6 py-6 flex flex-col justify-center">
+
+              <div className="size-10 sm:size-11 bg-zinc-900 rounded-lg mb-4 sm:mb-5"></div>
+
+              <h3 className="text-sm sm:text-base font-medium text-zinc-900">
+                Hands-on Practical Training
+              </h3>
+
+              <p className="text-sm sm:text-base leading-6 text-zinc-800 mt-2.5">
+                Work on real-world projects, practical assignments and live scenarios to gain industry exposure.
+              </p>
+
+            </div>
+
+          </div>
+
+          {/* Row 2 */}
+          <div className="flex flex-col md:flex-row gap-4 sm:gap-5">
+
+            {/* Card 3 */}
+            <div className="w-full md:w-[40%] min-h-[190px] md:min-h-[240px] bg-white rounded-xl hover:shadow-md transition-all duration-300 px-5 sm:px-6 py-6 flex flex-col justify-center">
+
+              <div className="size-10 sm:size-11 bg-zinc-900 rounded-lg mb-4 sm:mb-5"></div>
+
+              <h3 className="text-sm sm:text-base font-medium text-zinc-900">
+                Expert Mentorship
+              </h3>
+
+              <p className="text-sm sm:text-base leading-6 text-zinc-800 mt-2.5">
+                Receive personalized guidance from skilled trainers throughout your learning journey.
+              </p>
+
+            </div>
+
+            {/* Card 4 */}
+            <div className="w-full md:w-[60%] min-h-[220px] md:min-h-[240px] bg-white rounded-xl hover:shadow-md transition-all duration-300 p-5 sm:p-6 flex flex-col justify-center">
+
+              <div className="size-10 sm:size-11 bg-zinc-900 rounded-lg mb-4 sm:mb-5"></div>
+
+              <h3 className="text-sm sm:text-base font-medium text-zinc-900">
+                Flexible Learning Options
+              </h3>
+
+              <p className="text-sm sm:text-base leading-6 text-zinc-800 mt-2.5">
+                Choose between online and offline classes with flexible batch timings that suit your learning schedule.
+              </p>
+
+            </div>
+
+          </div>
+
+          {/* Row 3 */}
+          <div className="flex justify-center">
+
+            {/* Card 5 */}
+            <div className="w-full md:w-[60%] min-h-[190px] md:min-h-[220px] bg-white rounded-xl hover:shadow-md transition-all duration-300 px-5 sm:px-6 py-6 flex flex-col justify-center">
+
+              <div className="size-10 sm:size-11 bg-zinc-900 rounded-lg mb-4 sm:mb-5"></div>
+
+              <h3 className="text-sm sm:text-base font-medium text-zinc-900">
+                Placement Assistance
+              </h3>
+
+              <p className="text-sm sm:text-base leading-6 text-zinc-800 mt-2.5">
+                Get end-to-end career support, including resume preparation, interview training and job referrals.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+  )
 }
+
 export default TrainingPrograms
